@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<title>Сторінка з таблицею та CSS / Flexbox / Grid</title>
+<style>
+  /* --- CSS ЕЛЕМЕНТИ --- */
+  /* background-color – задає колір фону */
+  /* padding – внутрішні відступи */
+
+  body {
+    background-color: #f4f4f4;
+    padding: 20px;
+  }
+
+  .table-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #dfefff;
+  }
+
+  /* --- FLEXBOX --- */
+  /* display:flex – розташування елементів у ряд */
+  /* justify-content – центрування */
+
+  .flex-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #eef;
+    border-radius: 8px;
+    gap: 10px;
+  }
+
+  /* --- GRID --- */
+  /* display:grid – створення сітки */
+  /* grid-template-columns – кількість колонок */
+
+  .grid-example {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .g-item {
+    background-color: #cce5ff;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+  }
+  .yellow {
+    background-color: #ffe066;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .blue {
+    background-color: #66a3ff;
+    padding: 10px;
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+
+<h2>Таблиця використаних елементів CSS, Flexbox і Grid</h2>
+
+<div class="table-container">
+  <table>
+    <tr>
+      <th>Технологія</th>
+      <th>Елемент</th>
+      <th>Для чого використано</th>
+    </tr>
+    <tr>
+      <td>CSS</td>
+      <td>background-color</td>
+      <td>Задає колір фону сторінки та блоків</td>
+    </tr>
+    <tr>
+      <td>CSS</td>
+      <td>padding</td>
+      <td>Створює внутрішні відступи для зручності читання</td>
+    </tr>
+    <tr>
+      <td>Flexbox</td>
+      <td>display: flex</td>
+      <td>Розташування елементів у один ряд</td>
+    </tr>
+    <tr>
+      <td>Flexbox</td>
+      <td>justify-content</td>
+      <td>Центрування елементів</td>
+    </tr>
+    <tr>
+      <td>Grid</td>
+      <td>display: grid</td>
+      <td>Створює сітку елементів</td>
+    </tr>
+    <tr>
+      <td>Grid</td>
+      <td>grid-template-columns</td>
+      <td>Визначає кількість колонок у сітці</td>
+    </tr>
+  </table>
+</div>
+
+<p><b>Flexbox у вигляді таблиці:</b></p>
+<table style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+  <tr>
+    <th style="border:1px solid #aaa; padding:8px;">Елемент</th>
+    <th style="border:1px solid #aaa; padding:8px;">Символ</th>
+  </tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 1</td><td style="border:1px solid #aaa; padding:8px;">(Ґ_Ґ)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 2</td><td style="border:1px solid #aaa; padding:8px;">(Г_Г)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 3</td><td style="border:1px solid #aaa; padding:8px;">(Ґ_Ґ)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 4</td><td style="border:1px solid #aaa; padding:8px;">(Г_Г)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 5</td><td style="border:1px solid #aaa; padding:8px;">(Ґ_Ґ)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 6</td><td style="border:1px solid #aaa; padding:8px;">(Г_Г)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 7</td><td style="border:1px solid #aaa; padding:8px;">(Ґ_Ґ)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 8</td><td style="border:1px solid #aaa; padding:8px;">(Г_Г)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 9</td><td style="border:1px solid #aaa; padding:8px;">(Ґ_Ґ)</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">Flex 10</td><td style="border:1px solid #aaa; padding:8px;">(Г_Г)</td></tr>
+</table>
+
+</p> <div class="flex-info"> <div>(Ґ_Ґ)</div> <div>(Г_Г)</div> <div>(Ґ_Ґ)</div> <div>(Г_Г)</div> <div>(Ґ_Ґ)</div> <div>(Г_Г)</div> <div>(Ґ_Ґ)</div> <div>(Г_Г)</div> <div>(Ґ_Ґ)</div> <div>(Г_Г)</div> </div>
+
+<p><b>Grid у вигляді таблиці:</b></p>
+<table style="width:100%; border-collapse: collapse; margin-bottom:20px;">
+  <tr>
+    <th style="border:1px solid #aaa; padding:8px;">Grid №</th>
+    <th style="border:1px solid #aaa; padding:8px;">Елемент</th>
+  </tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">1</td><td style="border:1px solid #aaa; padding:8px;">Grid 1</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">2</td><td style="border:1px solid #aaa; padding:8px;">Grid 2</td></tr>
+  <tr><td style="border:1px solid #aaa; padding:8px;">3</td><td style="border:1px solid #aaa; padding:8px;">Grid 3</td></tr>
+</table>
+
+<div class="grid-example">
+  <div class="g-item">Grid 1</div>
+  <div class="g-item">Grid 2</div>
+  <div class="g-item">Grid 3</div>
+</div>
+
+</body>
+</html>
